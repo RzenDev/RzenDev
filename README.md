@@ -30,7 +30,7 @@ Experimental workspace for component patterns and interaction testing.
 - [Eficonsulting](https://eficonsulting.es/) - Corporate website delivery with practical frontend execution.
 - [Nomads Living](https://nomads-living.com/) - Production implementation and UI customization.
 - [Kleij Laboratory](https://groupkleij.com/) - Structured academic website with maintainability focus.
-- [El Morabito](https://el-morabito.vercel.app/) - Frontend project deployed on Vercel.
+- [El Morabito](https://elmorabito.com/) - Frontend project deployed on Vercel.
 - [AmpWave Music Player](https://ampwave-music-player.vercel.app/) - UI-focused music player with custom interaction work.
 - [Muros de Escollera San Juan](https://murosdeescollerasanjuan.es/) - Technical website delivery from local setup to production.
 
